@@ -1,10 +1,10 @@
 
 import React, { useState, useEffect } from 'react';
-import { Header } from './components/Header';
-import { Hero } from './components/Hero';
-import { ProjectsSection } from './components/ProjectsSection';
-import { CTASection } from './components/CTASection';
-import { Footer } from './components/Footer';
+import { Header } from './components/Header.tsx';
+import { Hero } from './components/Hero.tsx';
+import { ProjectsSection } from './components/ProjectsSection.tsx';
+import { CTASection } from './components/CTASection.tsx';
+import { Footer } from './components/Footer.tsx';
 
 const App: React.FC = () => {
   const [isDarkMode, setIsDarkMode] = useState(false);

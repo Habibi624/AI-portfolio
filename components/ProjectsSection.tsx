@@ -1,7 +1,7 @@
 
 import React from 'react';
-import { ProjectCard } from './ProjectCard';
-import { PROJECTS } from '../constants';
+import { ProjectCard } from './ProjectCard.tsx';
+import { PROJECTS } from '../constants.tsx';
 
 export const ProjectsSection: React.FC = () => {
   return (
